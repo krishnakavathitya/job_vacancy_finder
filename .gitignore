@@ -1,0 +1,16 @@
+# Database
+database.sqlite
+
+# Uploaded resumes/files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend build & deps
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
